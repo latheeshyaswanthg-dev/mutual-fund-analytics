@@ -1,0 +1,11 @@
+DAY 1 - DATA QUALITY & AMFI VALIDATION SUMMARY
+==================================================
+Fund Houses / AMC (fund_house): 10 unique values
+Categories (category): 2 unique values
+Sub-categories (sub_category): 12 unique values
+
+AMFI Code Validation:
+  - Codes in fund_master: 40
+  - Codes in nav_history: 40
+  - Missing in nav_history: 0
+  - Extra in nav_history: 0
