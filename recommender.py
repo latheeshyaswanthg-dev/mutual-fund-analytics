@@ -2,7 +2,7 @@
 from pathlib import Path
 import pandas as pd
 
-DATA_DIR = Path("data/processed")
+DATA_DIR = Path(__file__).resolve().parent / "data" / "processed"
 
 def recommend_funds(risk_appetite: str, top_n: int = 3) -> pd.DataFrame:
     """Return top_n funds by Sharpe ratio matching risk appetite (Low / Moderate / High)."""
@@ -49,3 +49,4 @@ if __name__ == "__main__":
         print("=" * 75)
         print(recommend_funds(lvl).to_string(index=False))
         print()
+
